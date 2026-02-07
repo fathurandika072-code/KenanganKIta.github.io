@@ -1,0 +1,707 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+
+  /* BACKGROUND HOME */
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.7)),
+    url("foto/bg-gradient.jpeg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* =====================
+   LOCK SCREEN – FIX FINAL
+===================== */
+.lock-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+
+  /* background tidak transparan */
+  background: radial-gradient(
+    circle at top,
+    #2a123f 0%,
+    #12091f 45%,
+    #05010a 100%
+  );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 99999;
+}
+
+.lock-box {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+
+  padding: 32px 36px;
+  border-radius: 22px;
+
+  box-shadow:
+    0 0 30px rgba(255, 105, 180, 0.35),
+    inset 0 0 12px rgba(255, 255, 255, 0.1);
+
+  max-width: 320px;
+  width: 90%;
+}
+
+.lock-box h2 {
+  color: #ffd6ea;
+  margin-bottom: 18px;
+}
+
+.lock-box input {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 14px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  margin-bottom: 14px;
+}
+
+.lock-box button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 18px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #ff6fae, #ff4f8b);
+  color: #fff;
+
+  box-shadow: 0 0 18px rgba(255, 105, 180, 0.45);
+}
+
+/* NAVBAR */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: rgba(20, 10, 30, 0.9);
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  z-index: 9999;
+  margin-bottom: 10px;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #ffd6e8;
+}
+
+/* COUNTER */
+.counter,
+.anniversary {
+  margin: 30px auto;
+  padding: 15px;
+  background: rgba(255, 192, 203, 0.1);
+  border-radius: 20px;
+  width: fit-content;
+  backdrop-filter: blur(10px);
+}
+
+/* GALLERY */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 60px auto;
+  flex-wrap: wrap;
+}
+
+.photo-card {
+  width: 360px;
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 4px solid pink;
+  padding: 16px;
+  border-radius: 18px;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* =====================
+   STORY / CERITA PERJALANAN
+===================== */
+.story {
+  max-width: 900px;
+  margin: 100px auto; /* jarak atas & bawah */
+  padding: 0 20px;
+  text-align: center;
+}
+
+/* JUDUL STORY */
+.story h2 {
+  margin-bottom: 40px;
+  font-size: 1.8rem;
+  color: #ffffff;
+}
+
+/* LIST TIMELINE */
+.story-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* CARD STORY */
+.story-item {
+  background: rgba(255, 192, 203, 0.08);
+  border: 1px solid rgba(255, 192, 203, 0.35);
+  border-radius: 24px; /* 🔑 ujung tumpul */
+  padding: 25px 30px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  text-align: left;
+  margin-bottom: 10px;
+  border-left: 4px solid pink;
+
+  transition: 0.4s ease;
+}
+
+.story-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 45px rgba(255, 182, 193, 0.35);
+}
+
+/* TANGGAL */
+.story-date {
+  display: block;
+  text-align: center;
+  margin-bottom: 10px;
+
+  font-weight: 600;
+  color: #ffb6c1;
+}
+
+/* ISI CERITA */
+.story-item p {
+  color: #eee;
+  line-height: 1.75;
+  font-size: 1rem;
+}
+
+/* CENTER ALL TEXT ONLY */
+body {
+  text-align: center;
+}
+
+/* teks paragraf & story tetap rapi */
+p {
+  text-align: center;
+}
+
+/* PARAGRAF STORY – BORDER SENDIRI */
+.story-item p {
+  margin-top: 14px;
+  padding: 14px 18px;
+
+  border: 1px solid rgba(255, 192, 203, 0.35);
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(8px);
+
+  color: #f1f1f1;
+  line-height: 1.75;
+  font-size: 1rem;
+}
+
+.story-item {
+  text-align: left;
+}
+
+.story-item span {
+  display: block;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* OPTIONAL: efek halus saat hover card */
+.story-item:hover p {
+  border-color: rgba(255, 182, 193, 0.6);
+  box-shadow: 0 0 20px rgba(255, 182, 193, 0.25);
+}
+
+/* judul */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-align: center;
+}
+
+.story-item p {
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* GRID STABIL */
+.music-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 26px;
+  max-width: 840px;
+  margin: 40px auto;
+  align-items: stretch; /* ⬅️ penting */
+}
+
+/* CARD */
+.music-card {
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 192, 203, 0.18);
+  border-radius: 26px;
+  padding: 18px;
+  cursor: pointer;
+  transition: 0.35s ease;
+
+  border: 1.5px solid rgba(255, 192, 203, 0.45);
+  box-shadow: 0 0 25px rgba(255, 182, 193, 0.25);
+}
+
+/* COVER WRAPPER */
+.cover {
+  width: 100%;
+  aspect-ratio: 1 / 1; /* ⬅️ KUNCI BIAR SERAGAM */
+  border-radius: 22px;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+}
+
+/* GAMBAR */
+.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* ⬅️ POTONG RAPI */
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+/* HOVER ZOOM HALUS (AMAN) */
+.music-card:hover .cover img {
+  transform: scale(1.05);
+}
+
+/* PLAY BUTTON */
+.play-btn {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.music-card:hover .play-btn {
+  opacity: 1;
+}
+
+/* JUDUL LAGU */
+.music-card p {
+  margin-top: 14px;
+  font-size: 15px;
+  color: #ffe6f0;
+  text-align: center;
+}
+
+/* ACTIVE */
+.music-card.active {
+  border-color: #ff9acb;
+  box-shadow: 0 0 40px rgba(255, 154, 203, 0.6);
+}
+
+/* =====================
+   NAVBAR SCALE UP
+===================== */
+.navbar {
+  height: 80px; /* sebelumnya ±60 */
+  padding: 0 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  font-size: 1.15rem; /* teks menu lebih besar */
+}
+
+/* Logo / Judul */
+.nav-logo {
+  font-size: 1.8rem; /* lebih dominan */
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Menu */
+.nav-menu {
+  display: flex;
+  gap: 34px; /* jarak antar menu */
+}
+
+.nav-menu li a {
+  font-size: 1.15rem;
+  padding: 10px 0;
+}
+
+/* Hover lebih elegan */
+.nav-menu li a::after {
+  height: 3px;
+}
+
+#music,
+#gallery,
+#anniversary,
+#story {
+  scroll-margin-top: 100px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.music-card.active .equalizer {
+  display: flex;
+}
+
+/* =====================
+   GALERI KENANGAN
+===================== */
+/* =====================
+   GALERI KENANGAN
+===================== */
+#gallery {
+  margin: 80px auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* 🔑 bikin semua ke tengah */
+}
+
+/* JUDUL */
+#gallery h2 {
+  width: 100%;
+  text-align: center; /* 🔑 pastikan teks di tengah */
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #f3c1d9;
+  letter-spacing: 1px;
+}
+
+/* CONTAINER */
+.carousel-container {
+  width: 75%; /* 🔑 diperkecil */
+  max-width: 520px; /* 🔑 foto tidak kebesaran */
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 22px;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255, 192, 203, 0.35);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45);
+}
+
+/* TRACK */
+.carousel-track {
+  display: flex;
+  transition: transform 0.7s ease-in-out;
+}
+
+/* IMAGE */
+.carousel-track img {
+  width: 100%;
+  height: auto; /* ikut ukuran asli */
+  object-fit: unset;
+  flex-shrink: 0;
+  border-radius: 22px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .carousel-container {
+    width: 90%;
+    max-width: 90%;
+  }
+
+  #gallery h2 {
+    font-size: 1.6rem;
+  }
+
+  .carousel-track img {
+    max-height: 360px;
+  }
+}
+
+/* SECTION */
+#photo {
+  max-width: 1000px;
+  margin: 80px auto;
+  text-align: center;
+}
+
+/* JUDUL */
+.photo-title {
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+  color: #ffffff;
+}
+
+/* ROW FOTO */
+.photo-row {
+  display: flex;
+  justify-content: center; /* ⬅️ tengah */
+  gap: 40px;
+}
+
+/* CARD */
+.photo-card {
+  width: 360px;
+  padding: 16px;
+  border: 2px solid rgba(255, 182, 193, 0.35);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-left: 4px solid #f3c1d9;
+}
+
+/* GAMBAR */
+.photo-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 768px) {
+  .photo-row {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* JUDUL FOTO */
+.photo-card h3 {
+  margin: 12px auto 8px;
+  padding: 8px 14px;
+
+  border: 1.5px solid rgba(255, 182, 193, 0.6);
+  border-radius: 12px;
+
+  display: inline-block; /* ⬅️ biar border pas teks */
+  color: #ffffff;
+  font-size: 1.2rem;
+}
+
+/* DESKRIPSI */
+.photo-card p {
+  margin: 10px auto 0;
+  padding: 10px 14px;
+
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  border-radius: 14px;
+
+  max-width: 90%;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #eaeaea;
+}
+
+.photo-card:hover h3,
+.photo-card:hover p {
+  box-shadow: 0 0 12px rgba(255, 182, 193, 0.35);
+}
+
+/*MUSIC*/
+#music {
+  text-align: center;
+}
+
+/* CARD UTAMA */
+.music-card {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  width: 200px;
+  margin: 15px;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.music-card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.music-card.active {
+  box-shadow: 0 0 20px pink;
+}
+
+/* HOVER FEEL */
+.music-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(255, 122, 182, 0.35);
+}
+
+/* PARAGRAF */
+.music-card p {
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.85);
+  margin-top: 10px;
+  letter-spacing: 0.3px;
+}
+
+/* SPAN HIGHLIGHT */
+.music-card span {
+  font-weight: 700;
+  color: #ffffff;
+  position: relative;
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 122, 182, 0.25),
+    rgba(255, 154, 203, 0.15)
+  );
+}
+
+/* GARIS AKSEN DI BAWAH SPAN */
+.music-card span::after {
+  content: "";
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: -4px;
+  height: 2px;
+  background: linear-gradient(90deg, #ff7ab6, #ffb6d9);
+  border-radius: 2px;
+}
+
+/* FEEL SAAT MUSIC ACTIVE */
+.music-card.active span {
+  color: #fff;
+  background: linear-gradient(120deg, #ff7ab6, #ff9acb);
+  box-shadow: 0 0 12px rgba(255, 122, 182, 0.8);
+}
+
+/*Set Up*/
+/* CARD FORM & DISPLAY */
+#eventSetup.card,
+#eventDisplay.card {
+  width: 90%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 24px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  margin: 12px auto; /* center horizontal tanpa body */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  border-left: 4px solid pink;
+  border-left: 4px solid pink;
+}
+
+/* JUDUL */
+#eventSetup h2,
+#eventDisplay h2 {
+  margin-bottom: 14px;
+}
+
+/* INPUT */
+#eventSetup input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+}
+
+/* BUTTON */
+#eventSetup button,
+#eventDisplay button {
+  padding: 12px 18px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* WARNA BUTTON */
+#saveEvent {
+  background: #ff5fa2;
+  color: #fff;
+}
+#editEvent {
+  background: #fdcb6e;
+}
+#deleteEvent {
+  background: #d63031;
+  color: white;
+}
+#openMaps {
+  background: #00cec9;
+}
+
+/* COUNTDOWN */
+#countdownText {
+  margin-top: 16px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffb6d9;
+}
+
+/* TOMBOL ACTIONS */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+}

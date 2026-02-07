@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Kenangan Kita</title>
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- LOCK SCREEN -->
+    <div class="lock-screen" id="lockScreen">
+      <div class="lock-box">
+        <h2>🔒 Private Memories</h2>
+        <input
+          type="password"
+          id="passwordInput"
+          placeholder="Masukkan password"
+        />
+        <button id="unlockBtn">Masuk</button>
+        <p id="errorText"></p>
+      </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <span class="nav-logo">Kenangan Kita</span>
+      <ul class="nav-menu">
+        <li><a href="#anniversary">Anniversary</a></li>
+        <li><a href="#music">Our Playlist</a></li>
+        <li><a href="#photo">Photo Card</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#eventSetup">Event</a></li>
+      </ul>
+    </nav>
+
+    <!-- COUNTER -->
+    <div class="counter">
+      <p>Kita sudah bersama selama</p>
+      <h2 id="daysTogether"></h2>
+    </div>
+
+    <section id="anniversary" class="anniversary">
+      <p>Menuju anniversary berikutnya 💞</p>
+      <h3 id="countdown"></h3>
+    </section>
+
+    <section id="music">
+      <h2>🎵 Music</h2>
+
+      <div class="music-card" onclick="playMusic(this, 'lagu/lagu1.mpeg')">
+        <img src="foto/cover1.jpg" />
+        <p>Aku Milikmu</p>
+        <span>Dewa-19</span>
+      </div>
+
+      <div class="music-card" onclick="playMusic(this, 'lagu/lagu2.mpeg')">
+        <img src="foto/cover2.jpg" />
+        <p>Untukku</p>
+        <span>Chrisye</span>
+      </div>
+
+      <div class="music-card" onclick="playMusic(this, 'lagu/lagu3.mpeg')">
+        <img src="foto/cover3.jpg" />
+        <p>Everything U Are</p>
+        <span>Hindia</span>
+      </div>
+
+      <audio id="player"></audio>
+    </section>
+
+    <!-- PHOTO CARD -->
+    <section id="photo">
+      <h2 class="photo-title">Photo Card 💞</h2>
+
+      <div class="photo-row">
+        <div class="photo-card">
+          <img src="foto/first-day.jpeg" />
+          <h3>First Day</h3>
+          <p>
+            Di foto ini masih kelihatan deg-degannya. Jujur masih canggung,
+            duduk juga masih jaga jarak, tapi senyum kita berdua tulus banget.
+            Dari sini kelihatan awal mula rasa nyaman itu pelan-pelan muncul.
+            Foto yang kalau dilihat lagi nanti pasti bikin senyum sendiri.
+          </p>
+        </div>
+
+        <div class="photo-card">
+          <img src="foto/epic.jpeg" />
+          <h3>Paling Epic</h3>
+          <p>
+            Kalau yang ini udah beda jauh. Udah nggak ada canggung, semuanya
+            lebih santai dan dekat. Kelihatan banget kalau udah nyaman satu sama
+            lain. Bukan lagi sekadar kenal, tapi udah jadi dua orang yang jalan
+            bareng sebagai satu tim.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <h2>📸 Galeri Kenangan</h2>
+
+      <div class="carousel-container">
+        <div class="carousel">
+          <div class="carousel-track" id="track">
+            <img src="foto/1.jpeg" />
+            <img src="foto/2.jpeg" />
+            <img src="foto/3.jpeg" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section id="story" class="story">
+      <h2>📖 Cerita Perjalanan Kita</h2>
+
+      <div class="story-item">
+        <span>Awal Bertemu</span>
+        <p>
+          Semua berawal dari pertemuan sederhana di kelas, saat guru bertanya
+          tentang asal sekolah yang sama namun kita belum saling kenal. Keanehan
+          itu justru jadi awal namamu mulai muncul di pikiranku. Meski sempat
+          ada momen kita dijodoh-jodohkan oleh teman kelas, saat itu aku masih
+          berusaha menepis perasaan karena keadaan. Namun, takdir lewat kelompok
+          P5 Embung perlahan mulai membuka jalan komunikasi kita melalui urusan
+          proposal dan keuangan.
+        </p>
+      </div>
+
+      <div class="story-item">
+        <span>Mulai Dekat</span>
+        <p>
+          Kedekatan kita makin intens saat P5 Kewirausahaan. Aku "memaksamu"
+          satu kelompok karena tahu keahlianmu, meski harus melewati sedikit
+          drama pemilihan anggota. Dari sering mengerjakan tugas bersama hingga
+          akhirnya sering mabar dan curhat dari malam sampai pagi, kita mulai
+          berbagi cerita kecil dan perhatian yang awalnya tidak disadari.
+          Meskipun sempat terpisah kelas antara IPA dan IPS, komunikasi kita
+          tetap terjaga dan perlahan semuanya terasa makin nyaman.
+        </p>
+      </div>
+
+      <div class="story-item">
+        <span>Hari Ini</span>
+        <p>
+          Kita sudah sampai di titik ini. Setelah melewati masa-masa bimbang dan
+          memutuskan untuk memulai kisah baru, kini kita bukan lagi sekadar
+          teman. Dari first date di angkringan hingga momen seru di Bali, kita
+          belajar untuk saling mengerti. Sudah 6 bulan kita berjalan bersama,
+          melewati bahagia, sedih, dan ego masing-masing. Tidak selalu sempurna,
+          tapi aku selalu berharap kita terus bertumbuh bersama menuju akhir
+          yang menyenangkan.
+        </p>
+      </div>
+    </section>
+
+    <!--Event SetUp-->
+    <section id="eventSetup" class="card">
+      <h2>Atur Acara Kenangan 💖</h2>
+
+      <input
+        id="eventName"
+        type="text"
+        placeholder="Nama Acara (contoh: Ketemu Lagi)"
+      />
+      <input id="eventDateTime" type="datetime-local" />
+      <input id="eventPlace" type="text" placeholder="Tempat Acara" />
+
+      <button id="saveEvent">Simpan Acara</button>
+    </section>
+
+    <section id="eventDisplay" class="card">
+      <h2 id="displayName">—</h2>
+      <p id="displayDate">—</p>
+      <p id="displayPlace">—</p>
+
+      <p id="countdownText">Belum ada acara</p>
+
+      <div class="actions">
+        <button id="openMaps">📍 Maps</button>
+        <button id="editEvent">✏️ Edit</button>
+        <button id="deleteEvent">🗑️ Hapus</button>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
